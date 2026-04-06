@@ -1,0 +1,7 @@
+{
+  "name": "WorkSync Attendance Portal",
+  "description": "A comprehensive attendance management system with QR scanning for employees and detailed reporting for admins.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
